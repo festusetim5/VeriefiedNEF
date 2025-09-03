@@ -1,0 +1,2 @@
+# VeriefiedNEF
+Work for GOD
